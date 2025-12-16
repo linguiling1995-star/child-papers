@@ -1,0 +1,6 @@
+{
+  "api_key": "your_api_key_here",
+  "default_aspect_ratio": "3:4",
+  "default_resolution": "4K",
+  "default_output_format": "png"
+}

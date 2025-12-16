@@ -1,0 +1,210 @@
+{
+  "超市": {
+    "core": [
+      {"chinese": "收银员", "pinyin": "shōu yín yuán"},
+      {"chinese": "货架", "pinyin": "huò jià"},
+      {"chinese": "购物车", "pinyin": "gòu wù chē"},
+      {"chinese": "收银台", "pinyin": "shōu yín tái"},
+      {"chinese": "入口", "pinyin": "rù kǒu"}
+    ],
+    "items": [
+      {"chinese": "苹果", "pinyin": "píng guǒ"},
+      {"chinese": "牛奶", "pinyin": "niú nǎi"},
+      {"chinese": "面包", "pinyin": "miàn bāo"},
+      {"chinese": "鸡蛋", "pinyin": "jī dàn"},
+      {"chinese": "香蕉", "pinyin": "xiāng jiāo"},
+      {"chinese": "饼干", "pinyin": "bǐng gān"},
+      {"chinese": "果汁", "pinyin": "guǒ zhī"},
+      {"chinese": "蔬菜", "pinyin": "shū cài"}
+    ],
+    "environment": [
+      {"chinese": "出口", "pinyin": "chū kǒu"},
+      {"chinese": "灯", "pinyin": "dēng"},
+      {"chinese": "墙", "pinyin": "qiáng"},
+      {"chinese": "价格牌", "pinyin": "jià gé pái"},
+      {"chinese": "促销海报", "pinyin": "cù xiāo hǎi bào"}
+    ]
+  },
+  "医院": {
+    "core": [
+      {"chinese": "医生", "pinyin": "yī shēng"},
+      {"chinese": "护士", "pinyin": "hù shi"},
+      {"chinese": "病床", "pinyin": "bìng chuáng"},
+      {"chinese": "药箱", "pinyin": "yào xiāng"},
+      {"chinese": "听诊器", "pinyin": "tīng zhěn qì"}
+    ],
+    "items": [
+      {"chinese": "体温计", "pinyin": "tǐ wēn jì"},
+      {"chinese": "针筒", "pinyin": "zhēn tǒng"},
+      {"chinese": "药片", "pinyin": "yào piàn"},
+      {"chinese": "创可贴", "pinyin": "chuāng kě tiē"},
+      {"chinese": "口罩", "pinyin": "kǒu zhào"},
+      {"chinese": "纱布", "pinyin": "shā bù"},
+      {"chinese": "棉签", "pinyin": "mián qiān"},
+      {"chinese": "血压计", "pinyin": "xuè yā jì"}
+    ],
+    "environment": [
+      {"chinese": "候诊室", "pinyin": "hòu zhěn shì"},
+      {"chinese": "挂号处", "pinyin": "guà hào chù"},
+      {"chinese": "药房", "pinyin": "yào fáng"},
+      {"chinese": "急诊", "pinyin": "jí zhěn"},
+      {"chinese": "走廊", "pinyin": "zǒu láng"}
+    ]
+  },
+  "公园": {
+    "core": [
+      {"chinese": "小朋友", "pinyin": "xiǎo péng yǒu"},
+      {"chinese": "长椅", "pinyin": "cháng yǐ"},
+      {"chinese": "滑梯", "pinyin": "huá tī"},
+      {"chinese": "秋千", "pinyin": "qiū qiān"},
+      {"chinese": "花坛", "pinyin": "huā tán"}
+    ],
+    "items": [
+      {"chinese": "气球", "pinyin": "qì qiú"},
+      {"chinese": "风筝", "pinyin": "fēng zheng"},
+      {"chinese": "皮球", "pinyin": "pí qiú"},
+      {"chinese": "自行车", "pinyin": "zì xíng chē"},
+      {"chinese": "冰淇淋", "pinyin": "bīng qí lín"},
+      {"chinese": "饮料", "pinyin": "yǐn liào"},
+      {"chinese": "面包", "pinyin": "miàn bāo"},
+      {"chinese": "水果", "pinyin": "shuǐ guǒ"}
+    ],
+    "environment": [
+      {"chinese": "大门", "pinyin": "dà mén"},
+      {"chinese": "小路", "pinyin": "xiǎo lù"},
+      {"chinese": "路灯", "pinyin": "lù dēng"},
+      {"chinese": "草坪", "pinyin": "cǎo píng"},
+      {"chinese": "指示牌", "pinyin": "zhǐ shì pái"}
+    ]
+  },
+  "学校": {
+    "core": [
+      {"chinese": "老师", "pinyin": "lǎo shī"},
+      {"chinese": "学生", "pinyin": "xué shēng"},
+      {"chinese": "黑板", "pinyin": "hēi bǎn"},
+      {"chinese": "课桌", "pinyin": "kè zhuō"},
+      {"chinese": "讲台", "pinyin": "jiǎng tái"}
+    ],
+    "items": [
+      {"chinese": "书本", "pinyin": "shū běn"},
+      {"chinese": "铅笔", "pinyin": "qiān bǐ"},
+      {"chinese": "橡皮", "pinyin": "xiàng pí"},
+      {"chinese": "书包", "pinyin": "shū bāo"},
+      {"chinese": "尺子", "pinyin": "chǐ zi"},
+      {"chinese": "蜡笔", "pinyin": "là bǐ"},
+      {"chinese": "地球仪", "pinyin": "dì qiú yí"},
+      {"chinese": "计算器", "pinyin": "jì suàn qì"}
+    ],
+    "environment": [
+      {"chinese": "教室", "pinyin": "jiào shì"},
+      {"chinese": "操场", "pinyin": "cāo chǎng"},
+      {"chinese": "图书馆", "pinyin": "tú shū guǎn"},
+      {"chinese": "食堂", "pinyin": "shí táng"},
+      {"chinese": "校门", "pinyin": "xiào mén"}
+    ]
+  },
+  "动物园": {
+    "core": [
+      {"chinese": "猴子", "pinyin": "hóu zi"},
+      {"chinese": "大象", "pinyin": "dà xiàng"},
+      {"chinese": "狮子", "pinyin": "shī zi"},
+      {"chinese": "熊猫", "pinyin": "xióng māo"},
+      {"chinese": "老虎", "pinyin": "lǎo hǔ"}
+    ],
+    "items": [
+      {"chinese": "竹子", "pinyin": "zhú zi"},
+      {"chinese": "肉", "pinyin": "ròu"},
+      {"chinese": "香蕉", "pinyin": "xiāng jiāo"},
+      {"chinese": "苹果", "pinyin": "píng guǒ"},
+      {"chinese": "水", "pinyin": "shuǐ"},
+      {"chinese": "笼子", "pinyin": "lóng zi"},
+      {"chinese": "假山", "pinyin": "jiǎ shān"},
+      {"chinese": "水池", "pinyin": "shuǐ chí"}
+    ],
+    "environment": [
+      {"chinese": "入口", "pinyin": "rù kǒu"},
+      {"chinese": "出口", "pinyin": "chū kǒu"},
+      {"chinese": "指示牌", "pinyin": "zhǐ shì pái"},
+      {"chinese": "围栏", "pinyin": "wéi lán"},
+      {"chinese": "休息区", "pinyin": "xiū xi qū"}
+    ]
+  },
+  "家庭": {
+    "core": [
+      {"chinese": "爸爸", "pinyin": "bà ba"},
+      {"chinese": "妈妈", "pinyin": "mā ma"},
+      {"chinese": "孩子", "pinyin": "hái zi"},
+      {"chinese": "沙发", "pinyin": "shā fā"},
+      {"chinese": "餐桌", "pinyin": "cān zhuō"}
+    ],
+    "items": [
+      {"chinese": "电视", "pinyin": "diàn shì"},
+      {"chinese": "冰箱", "pinyin": "bīng xiāng"},
+      {"chinese": "洗衣机", "pinyin": "xǐ yī jī"},
+      {"chinese": "玩具", "pinyin": "wán jù"},
+      {"chinese": "书本", "pinyin": "shū běn"},
+      {"chinese": "水果", "pinyin": "shuǐ guǒ"},
+      {"chinese": "杯子", "pinyin": "bēi zi"},
+      {"chinese": "碗", "pinyin": "wǎn"}
+    ],
+    "environment": [
+      {"chinese": "客厅", "pinyin": "kè tīng"},
+      {"chinese": "卧室", "pinyin": "wò shì"},
+      {"chinese": "厨房", "pinyin": "chú fáng"},
+      {"chinese": "门", "pinyin": "mén"},
+      {"chinese": "窗户", "pinyin": "chuāng hù"}
+    ]
+  },
+  "餐厅": {
+    "core": [
+      {"chinese": "服务员", "pinyin": "fú wù yuán"},
+      {"chinese": "厨师", "pinyin": "chú shī"},
+      {"chinese": "餐桌", "pinyin": "cān zhuō"},
+      {"chinese": "椅子", "pinyin": "yǐ zi"},
+      {"chinese": "菜单", "pinyin": "cài dān"}
+    ],
+    "items": [
+      {"chinese": "米饭", "pinyin": "mǐ fàn"},
+      {"chinese": "面条", "pinyin": "miàn tiáo"},
+      {"chinese": "饺子", "pinyin": "jiǎo zi"},
+      {"chinese": "汤", "pinyin": "tāng"},
+      {"chinese": "筷子", "pinyin": "kuài zi"},
+      {"chinese": "勺子", "pinyin": "sháo zi"},
+      {"chinese": "杯子", "pinyin": "bēi zi"},
+      {"chinese": "盘子", "pinyin": "pán zi"}
+    ],
+    "environment": [
+      {"chinese": "大门", "pinyin": "dà mén"},
+      {"chinese": "厨房", "pinyin": "chú fáng"},
+      {"chinese": "洗手间", "pinyin": "xǐ shǒu jiān"},
+      {"chinese": "收银台", "pinyin": "shōu yín tái"},
+      {"chinese": "装饰灯", "pinyin": "zhuāng shì dēng"}
+    ]
+  },
+  "交通工具": {
+    "core": [
+      {"chinese": "汽车", "pinyin": "qì chē"},
+      {"chinese": "公交车", "pinyin": "gōng jiāo chē"},
+      {"chinese": "自行车", "pinyin": "zì xíng chē"},
+      {"chinese": "地铁", "pinyin": "dì tiě"},
+      {"chinese": "火车", "pinyin": "huǒ chē"}
+    ],
+    "items": [
+      {"chinese": "轮子", "pinyin": "lún zi"},
+      {"chinese": "方向盘", "pinyin": "fāng xiàng pán"},
+      {"chinese": "座位", "pinyin": "zuò wèi"},
+      {"chinese": "车票", "pinyin": "chē piào"},
+      {"chinese": "站牌", "pinyin": "zhàn pái"},
+      {"chinese": "路灯", "pinyin": "lù dēng"},
+      {"chinese": "红绿灯", "pinyin": "hóng lǜ dēng"},
+      {"chinese": "马路", "pinyin": "mǎ lù"}
+    ],
+    "environment": [
+      {"chinese": "车站", "pinyin": "chē zhàn"},
+      {"chinese": "站台", "pinyin": "zhàn tái"},
+      {"chinese": "马路", "pinyin": "mǎ lù"},
+      {"chinese": "人行道", "pinyin": "rén xíng dào"},
+      {"chinese": "隧道", "pinyin": "suì dào"}
+    ]
+  }
+}
